@@ -1,0 +1,3 @@
+LIBRARY DiscordHook
+EXPORTS
+    _dummy_debug_proc@12=dummy_debug_proc @1

@@ -1,0 +1,16 @@
+LIBRARY discord_overlay_sdk_x64
+EXPORTS
+    CharEvent @1
+    ForwardMessage @2
+    ImeCancelComposition @3
+    ImeCommitText @4
+    ImeSetComposition @5
+    InitD3d12 @6
+    InitDxgi @7
+    KeyEvent @8
+    MouseButtonEvent @9
+    MouseMotionEvent @10
+    OnPresent @11
+    PointInsideClickZone @12
+    SetImeCompositionRangeCallback @13
+    SetImeSelectionBoundsCallback @14

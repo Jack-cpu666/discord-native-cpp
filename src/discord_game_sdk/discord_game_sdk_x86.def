@@ -1,0 +1,5 @@
+LIBRARY discord_game_sdk_x86
+EXPORTS
+    DiscordCreate @1
+    DiscordVersion @2
+    rust_eh_personality @3

@@ -1,0 +1,5 @@
+LIBRARY discord_wer
+EXPORTS
+    OutOfProcessExceptionEventCallback @1
+    OutOfProcessExceptionEventDebuggerLaunchCallback @2
+    OutOfProcessExceptionEventSignatureCallback @3

@@ -1,0 +1,3 @@
+LIBRARY discord_aegis_x86
+EXPORTS
+    AegisMain @1
